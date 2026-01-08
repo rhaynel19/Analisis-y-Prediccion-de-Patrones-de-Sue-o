@@ -1,28 +1,28 @@
-Predicción de la Calidad del Sueño usando Machine Learning
+Sleep Quality Prediction Using Machine Learning
 
-Autor: Fraimel Tm – Portafolio de Ciencia de Datos
+Author: Fraimel TM — Data Science Portfolio
 
-Descripción del Proyecto
+Project Description
 
-Este proyecto tiene como objetivo analizar los factores que afectan la calidad del sueño y construir un modelo de Machine Learning capaz de predecir qué tan bien dormirá una persona basándose en características de salud y estilo de vida.
+This project aims to analyze the factors that affect sleep quality and to build a Machine Learning model capable of predicting how well a person will sleep based on health and lifestyle features.
 
-Se utiliza el dataset Sleep Health and Lifestyle, compuesto por 374 registros con información sobre hábitos de sueño, actividad física, estrés, pasos diarios, edad, ritmo cardíaco y más.
+The project uses the Sleep Health and Lifestyle dataset, which contains 374 records with information on sleep habits, physical activity, stress levels, daily steps, age, heart rate, and other related variables.
 
-Objetivos
+Project Objectives
 
-Identificar los factores que más influyen en la calidad del sueño.
+Identify the most influential factors affecting sleep quality
 
-Realizar un análisis exploratorio (EDA) completo.
+Perform a complete Exploratory Data Analysis (EDA)
 
-Limpiar, transformar y preparar los datos.
+Clean, transform, and prepare the dataset
 
-Entrenar modelos de clasificación.
+Train classification models
 
-Seleccionar el mejor modelo y evaluar su rendimiento.
+Select the best-performing model and evaluate its performance
 
-Generar un modelo final para predicciones reales.
+Generate a final model for real-world predictions
 
-Tecnologías y Herramientas
+Technologies and Tools
 
 Python
 
@@ -36,43 +36,43 @@ Jupyter Notebooks
 
 Random Forest, Logistic Regression
 
-Joblib (para guardar el modelo)
+Joblib (model persistence)
 
-📁 Estructura del Proyecto
-└── sleep_quality_project/
-    ├── data_understanding.ipynb
-    ├── cleaning_data.ipynb
-    ├── eda_data.ipynb
-    ├── feature_data.ipynb
-    ├── data_modeling.ipynb
-    ├── text_model.ipynb
-    ├── cleaned_sleep_health_and_lifestyle_dataset.csv
-    ├── feature_engineered_sleep_health_and_lifestyle_dataset.csv
-    ├── quality_sleep_model.pkl
-    └── README.md
+📁 Project Structure
+sleep_quality_project/
+├── data_understanding.ipynb
+├── cleaning_data.ipynb
+├── eda_data.ipynb
+├── feature_data.ipynb
+├── data_modeling.ipynb
+├── test_model.ipynb
+├── cleaned_sleep_health_and_lifestyle_dataset.csv
+├── feature_engineered_sleep_health_and_lifestyle_dataset.csv
+├── quality_sleep_model.pkl
+└── README.md
 
-Metodología (CRISP-DM)
+Methodology (CRISP-DM)
 1. Data Understanding
 
-Exploración de variables.
+Variable exploration
 
-Identificación de patrones.
+Pattern identification
 
-Distribuciones, correlaciones y análisis inicial.
+Distributions, correlations, and initial analysis
 
 2. Data Cleaning
 
-Corrección de tipos de datos.
+Data type correction
 
-Limpieza de valores inconsistentes.
+Inconsistent value handling
 
-Normalización y estandarización.
+Normalization and standardization
 
 3. Feature Engineering
 
 One-Hot Encoding
 
-Selección de variables más relevantes:
+Selection of the most relevant features:
 
 Sleep Duration
 
@@ -86,26 +86,26 @@ Daily Steps
 
 Age
 
-4. EDA (Análisis Exploratorio)
+4. Exploratory Data Analysis (EDA)
 
-Visualización de distribuciones.
+Distribution visualizations
 
-Heatmaps de correlación.
+Correlation heatmaps
 
-Identificación de relaciones clave.
+Identification of key relationships
 
-5. Modelado
+5. Modeling
 
-Modelos probados:
+Models evaluated:
 
-Modelo	Accuracy
+Model	Accuracy
 Random Forest	0.9867
 Logistic Regression	0.96
 
-➡️ Modelo ganador: Random Forest
+➡️ Best model: Random Forest
 
-🎯 Resultados Principales
-⭐ Factores más importantes para predecir el sueño:
+🎯 Key Results
+⭐ Most important factors influencing sleep quality:
 
 Stress Level
 
@@ -119,28 +119,27 @@ Heart Rate
 
 Age
 
-⭐ Precisión alcanzada:
+⭐ Achieved accuracy:
 
-✔️ 98.6% (Random Forest)
+✔ 98.6% (Random Forest)
 
-📈 Interpretación de Resultados
+📈 Results Interpretation
 
-El estrés es el factor más determinante.
+Stress level is the most significant factor affecting sleep quality
 
-La actividad física mejora la calidad del sueño.
+Physical activity has a positive impact on sleep
 
-Las personas con más pasos diarios y ritmo cardíaco más estable tienden a dormir mejor.
+Individuals with higher daily steps and more stable heart rates tend to sleep better
 
-El modelo distingue bien entre las categorías 6, 7, 8 y 9.
+The model performs well distinguishing between sleep quality categories 6, 7, 8, and 9
 
-📦 Modelo Guardado
+📦 Saved Model
 
-El modelo final para predicción está disponible en:
+The final trained model is available at:
 
 ➡️ quality_sleep_model.pkl
 
-Ejemplo para usarlo:
-
+Example usage:
 import joblib
 import pandas as pd
 
@@ -155,14 +154,14 @@ new_data = pd.DataFrame({
     "Age": [28]
 })
 
-print("Predicción:", model.predict(new_data))
+print("Prediction:", model.predict(new_data))
 
-📝 Conclusión
+📝 Conclusion
 
-Este proyecto demuestra cómo características simples de estilo de vida pueden predecir con alta precisión la calidad del sueño.
-El modelo puede ampliarse para aplicaciones reales como apps de salud, dashboards o recomendaciones personalizadas.
+This project demonstrates how simple lifestyle-related features can be used to predict sleep quality with high accuracy.
+The model can be extended to real-world applications such as health apps, dashboards, or personalized recommendation systems.
 
-📬 Contacto
+📬 Contact
 
-Fraimel – Analista y Científico de Datos
-📧 Disponible para proyectos, colaboraciones y oportunidades.(Gratis)
+Fraimel — Data Analyst & Data Scientist
+📧 Open to projects, collaborations, and professional opportunities.
